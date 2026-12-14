@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+
+  --color-forest-900: #0b2118;
+  --color-forest-800: #153528;
+  --color-forest-700: #1d4635;
+  --color-gold-400: #d6c18a;
+  --color-gold-500: #b69b62;
+  --color-cream: #f4ebdd;
+  --color-beige: #d8c5a5;
+  --color-chocolate: #3a2119;
+}
+
+@layer base {
+  html {
+    background-color: #0b2118;
+    color: #f4ebdd;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #0b2118;
+    color: #f4ebdd;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Custom hairline scrollbars for order drawer */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b2118;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(214, 193, 138, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(214, 193, 138, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
