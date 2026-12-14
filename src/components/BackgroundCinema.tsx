@@ -14,9 +14,14 @@ const ANCHOR_FRAMES = [
   165, 175, 185, 196, 205, 218, 230, 240,
 ];
 
+// function getFramePath(index: number): string {
+//   const clamped = Math.max(1, Math.min(TOTAL_FRAMES, Math.round(index)));
+//   return `/frames/frame_${String(clamped).padStart(4, '0')}.webp`;
+// }
 function getFramePath(index: number): string {
   const clamped = Math.max(1, Math.min(TOTAL_FRAMES, Math.round(index)));
-  return `/frames/frame_${String(clamped).padStart(4, '0')}.webp`;
+
+  return `${import.meta.env.BASE_URL}frames/frame_${String(clamped).padStart(4, '0')}.webp`;
 }
 
 // Pre-allocated vectors for zero-GC Three.js render loop
