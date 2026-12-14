@@ -8,7 +8,7 @@ const STORY_PILLARS = [
     title: 'Golden Wheat & Flour',
     caption:
       'Stone-milled flour and sunlit grain falling gently onto cultured butter pastry.',
-    image: '/stills/wheat_flour.webp',
+    image: `${import.meta.env.BASE_URL}stills/wheat_flour.webp`,
     alt: 'Golden wheat grains and fine flour falling onto artisan pastry layers',
   },
   {
@@ -16,7 +16,7 @@ const STORY_PILLARS = [
     title: 'Slow-Cultured Craft',
     caption:
       'Patience in every knead, fold, and gentle water-bath bake for unforgettable texture.',
-    image: '/stills/butter_pastry.webp',
+    image: `${import.meta.env.BASE_URL}stills/butter_pastry.webp`,
     alt: 'Warm cultured butter melting over freshly baked laminated pastry layers',
   },
   {
@@ -24,7 +24,7 @@ const STORY_PILLARS = [
     title: 'From Oven to Table',
     caption:
       'Blistered sourdough crusts and delicate desserts meant to be shared with love.',
-    image: '/stills/bread_hero.webp',
+    image: `${import.meta.env.BASE_URL}stills/bread_hero.webp`,
     alt: 'Handcrafted artisan sourdough loaf illuminated by warm golden light',
   },
 ];
