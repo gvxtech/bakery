@@ -1,0 +1,8 @@
+{
+  "name": "LA FELICITÀ — Home Made Goodies",
+  "description": "Immersive 3D scroll-driven artisan bakery showcase for LA FELICITÀ — Home Made Goodies. Happiness Starts Here.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
